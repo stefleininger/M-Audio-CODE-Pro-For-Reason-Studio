@@ -30,25 +30,27 @@ Map	Pitch Bend		Pitch Bend
 Map	Modulation		Mod Wheel		
 Map	Back Button		Select Previous Patch		
 Map	Forward Button		Select Next Patch		
-//Map	Button 4		Select Previous Patch		
-//Map	Button 5		Select Next Patch		
-Map	Fader 1		Master Level		
-Map	Fader 2		Drum 1 Level		
-Map	Fader 3		Drum 2 Level		
-Map	Fader 4		Drum 3 Level		
-Map	Fader 5		Drum 4 Level		
-Map	Fader 7		Drum 5 Level		
-Map	Fader 8		Drum 6 Level		
-Map	Fader 9		Drum 7 Level		
-Map	Fader 10		Drum 8 Level		
-Map	Fader 12		Drum 9 Level		
-Map	Fader 13		Drum 10 Level		
-Map	Fader 14		Drum 11 Level		
-Map	Fader 15		Drum 12 Level		
-Map	Fader 17		Drum 13 Level		
-Map	Fader 18		Drum 14 Level		
-Map	Fader 19		Drum 15 Level		
-Map	Fader 20		Drum 16 Level		
+Map	Macro X		Bus FX P1		
+Map	Macro Y		Bus FX P2		
+Map	Fader 1		Drum 1 Level		
+Map	Fader 2		Drum 2 Level		
+Map	Fader 3		Drum 3 Level		
+Map	Fader 4		Drum 4 Level		
+Map	Fader 5		Drum 5 Level		
+Map	Fader 6		Drum 6 Level		
+Map	Fader 7		Drum 7 Level		
+Map	Fader 8		Drum 8 Level		
+Map	Fader 9		Drum 9 Level		
+Map	Fader 10		Drum 10 Level		
+Map	Fader 11		Drum 11 Level		
+Map	Fader 12		Drum 12 Level		
+Map	Fader 13		Drum 13 Level		
+Map	Fader 14		Drum 14 Level		
+Map	Fader 15		Drum 15 Level		
+Map	Fader 16		Drum 16 Level		
+Map	Fader 17		Master Level		
+Map	Fader 18		Master FX P1		
+Map	Fader 19		Master FX P2		
 Map	Knob 1		Drum 1 Pitch Offset		
 Map	Knob 2		Drum 2 Pitch Offset		
 Map	Knob 3		Drum 3 Pitch Offset		
@@ -65,62 +67,105 @@ Map	Knob 13		Drum 13 Pitch Offset
 Map	Knob 14		Drum 14 Pitch Offset		
 Map	Knob 15		Drum 15 Pitch Offset		
 Map	Knob 16		Drum 16 Pitch Offset		
-Map	Button 1		Quick Sample		
-Map	Button 2		Pad 1 Mute		
-Map	Button 3		Pad 2 Mute		
-Map	Button 7		Pad 5 Mute		
-Map	Button 8		Pad 6 Mute		
-Map	Button 9		Pad 7 Mute		
-Map	Button 10		Pad 8 Mute		
-Map	Button 12		Pad 9 Mute		
-Map	Button 13		Pad 10 Mute		
-Map	Button 14		Pad 11 Mute		
-Map	Button 15		Pad 12 Mute		
-Map	Button 17		Pad 13 Mute		
-Map	Button 18		Pad 14 Mute		
-Map	Button 19		Pad 15 Mute		
-Map	Button 20		Pad 16 Mute		
+Map	Button 1		Pad 1 Mute		
+Map	Button 2		Pad 2 Mute		
+Map	Button 3		Pad 3 Mute		
+Map	Button 4		Pad 4 Mute		
+Map	Button 5		Pad 5 Mute		
+Map	Button 6		Pad 6 Mute		
+Map	Button 7		Pad 7 Mute		
+Map	Button 8		Pad 8 Mute		
+Map	Button 9		Pad 9 Mute		
+Map	Button 10		Pad 10 Mute		
+Map	Button 11		Pad 11 Mute		
+Map	Button 12		Pad 12 Mute		
+Map	Button 13		Pad 13 Mute		
+Map	Button 14		Pad 14 Mute		
+Map	Button 15		Pad 15 Mute		
+Map	Button 16		Pad 16 Mute		
+Map	Pad 1 Hit Indication		Pad 1 Hit Indication		
+Map	Pad 2 Hit Indication		Pad 2 Hit Indication		
+Map	Pad 3 Hit Indication		Pad 3 Hit Indication		
+Map	Pad 4 Hit Indication		Pad 4 Hit Indication		
+Map	Pad 5 Hit Indication		Pad 5 Hit Indication		
+Map	Pad 6 Hit Indication		Pad 6 Hit Indication		
+Map	Pad 7 Hit Indication		Pad 7 Hit Indication		
+Map	Pad 8 Hit Indication		Pad 8 Hit Indication		
+Map	Pad 9 Hit Indication		Pad 9 Hit Indication		
+Map	Pad 10 Hit Indication		Pad 10 Hit Indication		
+Map	Pad 11 Hit Indication		Pad 11 Hit Indication		
+Map	Pad 12 Hit Indication		Pad 12 Hit Indication		
+Map	Pad 13 Hit Indication		Pad 13 Hit Indication		
+Map	Pad 14 Hit Indication		Pad 14 Hit Indication		
+Map	Pad 15 Hit Indication		Pad 15 Hit Indication		
+Map	Pad 16 Hit Indication		Pad 16 Hit Indication		
 					
 					
 Scope	Propellerheads	Redrum Drum Computer			
-//	Control Surface Item	Key	Remotable Item	Scale	Mode
-Map	Button 4		Select Previous Patch		
-Map	Button 5		Select Next Patch		
-Map	Fader 1		Master Level		
-Map	Fader 2		Drum 1 Level		
-Map	Fader 3		Drum 2 Level		
-Map	Fader 4		Drum 3 Level		
-Map	Fader 5		Drum 4 Level		
-Map	Fader 7		Drum 5 Level		
-Map	Fader 8		Drum 6 Level		
-Map	Fader 9		Drum 7 Level		
-Map	Fader 10		Drum 8 Level		
-Map	Fader 12		Drum 9 Level		
-Map	Fader 13		Drum 10 Level		
-Map	Knob 1		Drum 1 Pan		
-Map	Knob 2		Drum 2 Pan		
-Map	Knob 3		Drum 3 Pan		
-Map	Knob 4		Drum 4 Pan		
-Map	Knob 5		Drum 5 Pan		
-Map	Knob 6		Drum 6 Pan		
-Map	Knob 7		Drum 7 Pan		
-Map	Knob 8		Drum 8 Pan		
-Map	Knob 9		Drum 1 Pitch		
-Map	Knob 10		Drum 2 Pitch		
-Map	Knob 11		Drum 3 Pitch		
-Map	Knob 12		Drum 4 Pitch		
-Map	Knob 13		Drum 5 Pitch		
-Map	Knob 14		Drum 6 Pitch		
-Map	Knob 15		Drum 7 Pitch		
-Map	Knob 16		Drum 8 Pitch		
-Map	Button 1		Run		
-Map	Button 2		Enable Pattern Section Playback		
-Map	Button 3		Pattern Select in Bank		
-Map	Button 6		Bank Select		
-Map	Button 7		Pattern Enable		
-Map	Button 8		Shuffle		
-Map	Macro X		Drum 9 Pitch		
-Map	Macro Y		Drum 10 Pitch		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Drum 1 Level		
+Map	Fader 2		Drum 2 Level		
+Map	Fader 3		Drum 3 Level		
+Map	Fader 4		Drum 4 Level		
+Map	Fader 5		Drum 5 Level		
+Map	Fader 6		Drum 6 Level		
+Map	Fader 7		Drum 7 Level		
+Map	Fader 8		Drum 8 Level		
+Map	Fader 9		Drum 9 Level		
+Map	Fader 10		Drum 10 Level		
+Map	Fader 11		Drum 1 Pan		
+Map	Fader 12		Drum 2 Pan		
+Map	Fader 13		Drum 3 Pan		
+Map	Fader 14		Drum 4 Pan		
+Map	Fader 15		Drum 5 Pan		
+Map	Fader 16		Drum 6 Pan		
+Map	Fader 17		Drum 7 Pan		
+Map	Fader 18		Drum 8 Pan		
+Map	Fader 19		Drum 9 Pan		
+Map	Fader 20		Drum 10 Pan		
+Map	Knob 1		Drum 1 Pitch
+Map	Knob 2			Drum 2 Pitch
+Map	Knob 3		Drum 3 Pitch
+Map	Knob 4		Drum 4 Pitch
+Map	Knob 5		Drum 5 Pitch
+Map	Knob 6		Drum 6 Pitch
+Map	Knob 7		Drum 7 Pitch
+Map	Knob 8		Drum 8 Pitch
+Map	Knob 9		Drum 9 Pitch
+Map	Knob 10		Drum 10 Pitch
+Map	Knob 11		Master Level
+Map	Knob 12		Pattern Select in Bank
+Map	Knob 13		Drum 1 Length
+Map	Knob 14		Drum 8 Length
+Map	Knob 15		Drum 9 Length
+Map	Knob 16		Drum 10 Length
+Map	Button 1		Drum 1 Mute
+Map	Button 2		Drum 2 Mute
+Map	Button 3		Drum 3 Mute
+Map	Button 4		Drum 4 Mute
+Map	Button 5		Drum 5 Mute
+Map	Button 6		Drum 6 Mute
+Map	Button 7		Drum 7 Mute
+Map	Button 8		Drum 8 Mute
+Map	Button 9		Drum 9 Mute
+Map	Button 10		Drum 10 Mute
+Map	Button 11		Run
+Map	Button 12		Pattern 1
+Map	Button 13		Pattern 2
+Map	Button 14		Pattern 3
+Map	Button 15		Pattern 4
+Map	Button 16		Pattern 5
+Map	Redrum 1 Hit		Drum 1 is playing
+Map	Redrum 2 Hit		Drum 2 is playing
+Map	Redrum 3 Hit		Drum 3 is playing
+Map	Redrum 4 Hit		Drum 4 is playing
+Map	Redrum 5 Hit		Drum 5 is playing
+Map	Redrum 6 Hit		Drum 6 is playing
+Map	Redrum 7 Hit		Drum 7 is playing
+Map	Redrum 8 Hit		Drum 8 is playing
+Map	Redrum 9 Hit		Drum 9 is playing
+Map	Redrum 10 Hit		Drum 10 is playing
 					
 					
 Scope	Propellerheads	Dr.REX Loop Player
