@@ -42,9 +42,10 @@ Codec de surface de contrôle personnalisé (**Lua Remote**) et fichier de mappa
 
 ## Installation
 
-1. **Récupérer les fichiers :** place le script `.lua` (`Code25.lua`) et le fichier `.remotemap` associé dans le dossier des surfaces de contrôle personnalisées de **Reason** (selon ton installation et ta version de Reason).
-2. **Vérifier le port LED :** contrôle la constante `LED_OUTPUT_PORT` dans le script (`2` par défaut) selon la configuration MIDI de ton interface / de ton **M-Audio Code 25** (vérifiable avec un moniteur MIDI comme **MIDI-OX** ou **SendSX**).
-3. **Charger dans Reason :** ouvre **Reason**, recharge les surfaces de contrôle (ou redémarre Reason) et sélectionne la surface **M-Audio Code 25**.
+1. <span style="color: red;">**Sauvegarder les fichiers:** il est indispensable de faire une sauvegarde de vos fichiers d'origine. Renomme tes fichiers d'origine en Code25.lua.bak et Code25.remotemap.bak.</span>
+2. **Récupérer les fichiers :** place le script `.lua` (`Code25.lua`) et le fichier `.remotemap` associé dans le dossier des surfaces de contrôle personnalisées de **Reason** (selon ton installation et ta version de Reason).
+3. **Vérifier le port LED :** contrôle la constante `LED_OUTPUT_PORT` dans le script (`2` par défaut) selon la configuration MIDI de ton interface / de ton **M-Audio Code 25** (vérifiable avec un moniteur MIDI comme **MIDI-OX** ou **SendSX**).
+4. **Charger dans Reason :** ouvre **Reason**, recharge les surfaces de contrôle (ou redémarre Reason) et sélectionne la surface **M-Audio Code 25**.
 
 ---
 
