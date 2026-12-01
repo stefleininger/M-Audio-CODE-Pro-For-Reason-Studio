@@ -6,6 +6,10 @@ Codec de surface de contrôle personnalisé (**Lua Remote**) et fichier de mappa
 
 [Documentation](https://stefleininger.github.io/code-pro)
 
+## Sources
+* **Protocole Sysex :** https://github.com/emreozcelik/M-Audio-CODE-MIDI-Keyboard-SysEx-Reverse-Engineering
+* **Reason Remote control surface mapping templates :** https://github.com/BoraasDigital/reason-remotemaps
+
 ## Fonctionnalités et améliorations apportées
 
 ### 1. Retour d'état visuel par LED via SysEx (`port = 2`)
