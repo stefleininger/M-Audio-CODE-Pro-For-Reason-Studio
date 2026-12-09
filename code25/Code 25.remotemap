@@ -2,7 +2,7 @@ Propellerhead Remote Mapping File
 File Format Version	1.0.0				
 Control Surface Manufacturer	M-Audio				
 Control Surface Model	Code 25				
-Map Version	1.0.5				
+Map Version	2.0.1				
 					
 //This is a remote map for the M-Audio Code 25 and Reason 14				
 					
@@ -168,34 +168,46 @@ Map	Redrum 9 Hit		Drum 9 is playing
 Map	Redrum 10 Hit		Drum 10 is playing
 					
 					
-Scope	Propellerheads	Dr.REX Loop Player
+Scope	Propellerheads	Dr.REX Loop Player			
 //	Control Surface Item	Key	Remotable Item	Scale	Mode
-Map	Button 4		Select Previous Patch		
-Map	Button 5		Select Next Patch		
+Map	Pitch Bend		Pitch Bend		
+Map	Modulation		Mod Wheel		
+Map	Back Button		Select Next Patch		
+Map	Forward Button		Select Previous Patch		
 Map	Fader 1		Master Level		
-Map	Fader 2		Filter Env Attack		
-Map	Fader 3		Filter Env Decay		
-Map	Fader 4		Filter Env Sustain		
-Map	Fader 5		Filter Env Release		
-Map	Fader 7		Amp Env Attack		
-Map	Fader 8		Amp Env Decay		
-Map	Fader 9		Amp Env Sustain		
-Map	Fader 10		Amp Env Release		
-Map	Knob 1		Filter Env Amount		
-Map	Knob 2		Transpose		
-Map	Knob 3		Osc Env Amount		
-Map	Knob 4		Osc Octave		
-Map	Knob 5		Osc Fine Tune		
-Map	Knob 6		LFO1 Amount		
-Map	Knob 7		LFO1 Rate		
-Map	Knob 8		Pan		
+Map	Fader 2		Amp Env Attack		
+Map	Fader 3		Amp Env Decay		
+Map	Fader 4		Amp Env Sustain		
+Map	Fader 5		Amp Env Release		
+Map	Fader 6		Filter Env Amount		
+Map	Fader 7		Filter Env Attack		
+Map	Fader 8		Filter Env Decay		
+Map	Fader 9		Filter Env Sustain		
+Map	Fader 10		Filter Env Release		
+Map	Knob 1		Osc Env Amount
+Map	Knob 2		Osc Octave		
+Map	Knob 3		LFO1 Rate		
+Map	Knob 4		LFO1 Amount		
+Map	Knob 5		Filter Env Vel Amount
+Map	Knob 6		Amp Vel Amount
+Map	Knob 7		Loop Transpose
+Map	Knob 8		Loop Level
 Map	Button 1		Run		
-Map	Button 2		Enable Loop Playback		
-Map	Button 3		Filter On/Off		
-Map	Button 6		Filter Mode		
-Map	Button 7		LFO Sync Enable		
-Map	Button 8		LFO1 Wave		
-Map	Button 9		LFO1 Dest		
+Map	Button 2		Select Loop 1		
+Map	Button 3		Select Loop 2		
+Map	Button 4		Select Loop 3		
+Map	Button 5		Select Loop 4		
+Map	Button 6		Select Loop 5		
+Map	Button 7		Select Loop 6		
+Map	Button 8		Select Loop 7		
+Map	Button 9		Select Loop 8		
+Map	Button 10 		Trigger Next Setting		
+Map	Button 11		Filter On/Off		
+Map	Button 12		Filter Mode
+Map	Button 13		LFO Sync Enable
+Map	Button 14		LFO1 Wave		
+Map	Button 15		LFO1 Dest		
+Map	Button 16		Enable Loop Playback		
 Map	Macro X		Filter Freq		
 Map	Macro Y		Filter Res		
 					
@@ -1489,6 +1501,7 @@ Map	Button 4		Select Previous Patch
 Map	Button 5		Select Next Patch
 
 Scope	Propellerhead Software	se.propellerheads.AcousticGuitarist
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
 Map	Back Button		Select Previous Patch		
 Map	Forward Button		Select Next Patch		
 Map	Fader 1		Volume		
@@ -1505,3 +1518,63 @@ Map	Button 2		Fret Noise
 Map	Button 3		Low Tune		
 Map	Button 4		Latch		
 Map	Button 5		Doubling		
+
+Scope	Propellerhead Software	se.propellerheads.Polytone
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Pitch Bend		Pitch Bend		
+Map	Modulation		Mod Wheel		
+Map	Back Button		Select Next Patch		
+Map	Forward Button		Select Previous Patch	
+Map	Fader 1		Master Volume
+Map	Fader 2		Layer Balance
+Map	Fader 3		Age
+Map	Fader 4		Global LFO Rate
+Map	Fader 5		Reverb Decay
+Map	Fader 6		Amp Gain A
+Map	Fader 7		Amp Env Attack A
+Map	Fader 8		Amp Env Decay A
+Map	Fader 9		Amp Env Sustain A
+Map	Fader 10		Amp Env Release A
+Map	Fader 11		Amp Gain B
+Map	Fader 12		Amp Env Attack B
+Map	Fader 13		Amp Env Decay B
+Map	Fader 14		Amp Env Sustain B
+Map	Fader 15		Amp Env Release B
+Map	Fader 16		Noise Level A
+Map	Fader 17		Portamento Time A
+Map	Fader 18		FM Amt A
+Map	Fader 19		Portamento Time B
+Map	Fader 20		FM Amt B
+Map	Knob 1		Global LFO Level
+Map	Knob 2		Global LFO Dest
+Map	Knob 3		Chorus Amount
+Map	Knob 4		Reverb Amount
+Map	Knob 5		Filter Type A
+Map	Knob 6		Filter Env Amt A
+Map	Knob 7		Osc 1 Pitch A
+Map	Knob 8		Osc 2 Pitch A
+Map	Knob 9		Filter Freq B
+Map	Knob 10		Filter Reso B
+Map	Knob 11		Filter Type B
+Map	Knob 12		Filter Env Amt B
+Map	Knob 13		Osc 1 Pitch B
+Map	Knob 14		Osc 2 Pitch B
+Map	Knob 15		Filter Mod A
+Map	Knob 16		Filter Mod B
+Map	Button 1		Layer Select
+Map	Button 2		Key Mode
+Map	Button 3		Global LFO Sync
+Map	Button 4		Chorus Type
+Map	Button 5		Reverb Type
+Map	Button 6		Portamento Mode A
+Map	Button 7		Osc 1 Wave A
+Map	Button 8		Osc 2 Wave A
+Map	Button 9		Osc Sync A
+Map	Button 10		LFO Wave A
+Map	Button 11		Portamento Mode B
+Map	Button 12		Osc 1 Wave B
+Map	Button 13		Osc 2 Wave B
+Map	Button 14		Osc Sync B
+Map	Button 15		LFO Wave B
+Map	Macro X		Filter Freq A
+Map	Macro Y		Filter Reso A
