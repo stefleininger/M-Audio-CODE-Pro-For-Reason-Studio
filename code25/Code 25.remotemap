@@ -2,7 +2,7 @@ Propellerhead Remote Mapping File
 File Format Version	1.0.0				
 Control Surface Manufacturer	M-Audio				
 Control Surface Model	Code 25				
-Map Version	2.0.1				
+Map Version	2.0.2				
 					
 //This is a remote map for the M-Audio Code 25 and Reason 14				
 					
@@ -1578,3 +1578,45 @@ Map	Button 14		Osc Sync B
 Map	Button 15		LFO Wave B
 Map	Macro X		Filter Freq A
 Map	Macro Y		Filter Reso A
+
+Scope	Propellerhead Software	se.propellerheads.ElectricGuitaristPopC
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Volume		
+Map	Fader 2		Grit		
+Map	Fader 3		Delay
+Map	Fader 4		Chorus
+Map	Fader 5		Reverb
+Map	Knob 1		Amp
+Map	Knob 2		Crunch
+Map	Knob 3		Swing
+Map	Knob 4		Feel
+Map	Knob 5		Style
+Map	Knob 6		Guitar
+Map	Knob 7		Delay Rate
+Map	Button 1		Drop D
+Map	Button 2		Latch
+Map	Button 3		Doubling
+Map	Button 4		Key
+
+Scope	Propellerhead Software	se.propellerheads.ElectricGuitaristPC
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Volume		
+Map	Fader 2		Thrust		
+Map	Fader 3		Slapback
+Map	Fader 4		Chorus
+Map	Fader 5		Reverb
+Map	Knob 1		Amp
+Map	Knob 2		Drive
+Map	Knob 3		Swing
+Map	Knob 4		Feel
+Map	Knob 5		Style
+Map	Knob 6		Guitar
+Map	Knob 7		Echo
+Map	Button 1		Drop D
+Map	Button 2		Latch
+Map	Button 3		Doubling
+Map	Button 4		Key
