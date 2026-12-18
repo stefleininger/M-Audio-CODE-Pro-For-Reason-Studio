@@ -133,6 +133,27 @@ local REDRUM_PAD_LED_CONFIG = {
     { name = "Redrum 10 Hit", off_hi = 0x01, off_lo = 0x1F, on_hi = 0x01, on_lo = 0x1F, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
 }
 
+-- Retour LED des pads piloté par l'activation des steps dans Thor :
+--   idle = blanc au repos, hit = orange lors de l'activation.
+local THOR_PAD_LED_CONFIG = {
+    { name = "Thor Step 1",  off_hi = 0x00, off_lo = 0x3C, on_hi = 0x00, on_lo = 0x3C, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 2",  off_hi = 0x00, off_lo = 0x47, on_hi = 0x00, on_lo = 0x47, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 3",  off_hi = 0x00, off_lo = 0x52, on_hi = 0x00, on_lo = 0x52, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 4",  off_hi = 0x00, off_lo = 0x5D, on_hi = 0x00, on_lo = 0x5D, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 5",  off_hi = 0x00, off_lo = 0x68, on_hi = 0x00, on_lo = 0x68, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 6",  off_hi = 0x00, off_lo = 0x73, on_hi = 0x00, on_lo = 0x73, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 7",  off_hi = 0x00, off_lo = 0x7E, on_hi = 0x00, on_lo = 0x7E, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 8",  off_hi = 0x01, off_lo = 0x09, on_hi = 0x01, on_lo = 0x09, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 9",  off_hi = 0x01, off_lo = 0x14, on_hi = 0x01, on_lo = 0x14, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 10", off_hi = 0x01, off_lo = 0x1F, on_hi = 0x01, on_lo = 0x1F, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 11", off_hi = 0x01, off_lo = 0x2A, on_hi = 0x01, on_lo = 0x2A, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 12", off_hi = 0x01, off_lo = 0x35, on_hi = 0x01, on_lo = 0x35, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 13", off_hi = 0x01, off_lo = 0x40, on_hi = 0x01, on_lo = 0x40, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 14", off_hi = 0x01, off_lo = 0x4B, on_hi = 0x01, on_lo = 0x4B, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 15", off_hi = 0x01, off_lo = 0x56, on_hi = 0x01, on_lo = 0x56, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+    { name = "Thor Step 16", off_hi = 0x01, off_lo = 0x61, on_hi = 0x01, on_lo = 0x61, idle = PAD_COLOR_WHITE, hit = PAD_COLOR_ORANGE },
+}
+
 -- Correspondance complète des 4 modes XY :
 --   Button 17 (CC 28) = SYNTH (Macro X / Y)   -> Vert
 --   Button 18 (CC 29) = FX    (FX X / Y)      -> Cyan
@@ -189,7 +210,7 @@ end
 
 -- Ajoute à `items` les entrées de retour LED non encore déclarées (ex. Kong Hit Indication)
 local function registerPadHitItems(items)
-    for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG }) do
+    for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG, THOR_PAD_LED_CONFIG }) do
         for _, cfg in ipairs(list) do
             if not cfg.skip_register then
                 table.insert(items, {
@@ -213,7 +234,7 @@ local function resolveControlIndexes(items)
     for _, btn in ipairs(LED_BUTTONS) do
         btn.index = nil
     end
-    for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG }) do
+    for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG, THOR_PAD_LED_CONFIG }) do
         for _, cfg in ipairs(list) do
             cfg.index = nil
             cfg.last_hit = nil
@@ -227,7 +248,7 @@ local function resolveControlIndexes(items)
             end
         end
 
-        for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG }) do
+        for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG, THOR_PAD_LED_CONFIG }) do
             for _, cfg in ipairs(list) do
                 if item.name == cfg.name then
                     cfg.index = i
@@ -304,7 +325,7 @@ end
 
 -- Initialise les 16 pads (Kong et Redrum) à leur couleur de repos (blanc) au démarrage
 local function initPadLeds()
-    for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG }) do
+    for _, list in ipairs({ KONG_PAD_LED_CONFIG, REDRUM_PAD_LED_CONFIG, THOR_PAD_LED_CONFIG }) do
         for _, pad in ipairs(list) do
             pad.last_hit = false
             queueLed(pad.off_hi, pad.off_lo, pad.idle)
@@ -603,11 +624,11 @@ function remote_probe(manufacturer, model, prober)
     local i = 1
     while i <= #ordered_keys do
         local outPort = ordered_keys[i]
-        local inPort = ordered_keys[i]
+        local inPort = responsePairs[outPort]
         local nextOutPort = ordered_keys[i + 1]
-        if nextOutPort ~= nil then
+        if inPort ~= nil and nextOutPort ~= nil then
             local nextInPort = responsePairs[nextOutPort]
-            if inPort + 3 == nextInPort and outPort + 3 == nextOutPort then
+            if nextInPort ~= nil and inPort + 3 == nextInPort and outPort + 3 == nextOutPort then
                 table.insert(results, {
                     in_ports = { inPort, inPort + 3, inPort + 2 },
                     out_ports = { outPort, outPort + 3, outPort + 2 },
