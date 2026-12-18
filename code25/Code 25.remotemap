@@ -2,7 +2,7 @@ Propellerhead Remote Mapping File
 File Format Version	1.0.0				
 Control Surface Manufacturer	M-Audio				
 Control Surface Model	Code 25				
-Map Version	2.0.2				
+Map Version	2.1.0				
 					
 //This is a remote map for the M-Audio Code 25 and Reason 14				
 					
@@ -172,8 +172,8 @@ Scope	Propellerheads	Dr.REX Loop Player
 //	Control Surface Item	Key	Remotable Item	Scale	Mode
 Map	Pitch Bend		Pitch Bend		
 Map	Modulation		Mod Wheel		
-Map	Back Button		Select Next Patch		
-Map	Forward Button		Select Previous Patch		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
 Map	Fader 1		Master Level		
 Map	Fader 2		Amp Env Attack		
 Map	Fader 3		Amp Env Decay		
@@ -212,103 +212,133 @@ Map	Macro X		Filter Freq
 Map	Macro Y		Filter Res		
 					
 					
-Scope	Propellerheads	Thor Polysonic Synthesizer
+Scope	Propellerheads	THOR Polysonic Synthesizer
 //	Control Surface Item	Key	Remotable Item	Scale	Mode
-Map	Pitch Bend		Pitch Bend		
-Map	Modulation		Mod Wheel		
-Map	Button 4		Select Previous Patch		
-Map	Button 5		Select Next Patch		
+Map	Pitch Bend		Pitch Bend
+Map	Modulation		Mod Wheel
+Map	Back Button		Select Previous Patch
+Map	Forward Button		Select Next Patch
 Map	Fader 1		Master Level		
 Map	Fader 2		Rotary 1		
 Map	Fader 3		Rotary 2		
 Map	Fader 4		Osc 1 And 2 Level		
 Map	Fader 5		Osc 3 Level		
-Map	Fader 7		Global Env Attack		
+Map	Fader 6		Global Env Attack		
+Map	Fader 7		Global Env Hold		
 Map	Fader 8		Global Env Decay		
 Map	Fader 9		Global Env Sustain		
 Map	Fader 10		Global Env Release		
-Map	Fader 12		Mod Env Delay		
-Map	Fader 13		Mod Env Attack		
-Map	Fader 14		Mod Env Decay		
-Map	Fader 15		Mod Env Release		
-Map	Fader 17		Amp Env Attack		
-Map	Fader 18		Amp Env Decay		
-Map	Fader 19		Amp Env Sustain		
-Map	Fader 20		Amp Env Release		
-Map	Knob 1		Osc 1 Semitone		
-Map	Knob 2		Osc 1 Fine Tune		
-Map	Knob 3		Filter 1 Drive		
-Map	Knob 4		Filter 1 Env Amount		
-Map	Knob 5		Filter Env Attack		
-Map	Knob 6		Filter Env Decay		
-Map	Knob 7		Filter Env Sustain		
-Map	Knob 8		Filter Env Release		
-Map	Knob 9		Filter 2 Freq		
-Map	Knob 10		Filter 2 Res		
-Map	Knob 11		Filter 2 Drive		
-Map	Knob 12		Filter 2 Env Amount		
-Map	Knob 13		Filter 3 Freq		
-Map	Knob 14		Filter 3 Res		
-Map	Knob 15		Filter 3 Drive		
-Map	Knob 16		Filter 3 Global Env Amount		
+Map	Fader 11		Mod Env Delay		
+Map	Fader 12		Mod Env Attack		
+Map	Fader 13		Mod Env Decay		
+Map	Fader 14		Mod Env Release		
+Map	Fader 15		Filter 3 Drive		
+Map	Fader 16		Amp Env Attack
+Map	Fader 17		Amp Env Decay		
+Map	Fader 18		Amp Env Sustain		
+Map	Fader 19		Amp Env Release		
+Map	Fader 20		Amplifier Gain		
+Map	Knob 1		Delay Time		
+Map	Knob 2		Delay Feedback		
+Map	Knob 3		Delay Amt		
+Map	Knob 4		Delay Dry Wet		
+Map	Knob 5		Chorus Delay		
+Map	Knob 6		Chorus Feedback		
+Map	Knob 7		Chorus Amt		
+Map	Knob 8		Chorus Dry Wet		
+Map	Knob 9		Osc 1 Kbd		
+Map	Knob 10		Osc 1 Oct		
+Map	Knob 11		Osc 1 Semi		
+Map	Knob 12		Osc 1 Tune		
+Map	Knob 13		Filter 1 Freq		
+Map	Knob 14		Filter 1 Res		
+Map	Knob 15		Filter 2 Freq		
+Map	Knob 16		Filter 2 Res		
 Map	Button 1		Step Sequencer Run		
 Map	Button 2		Button 1		
 Map	Button 3		Button 2		
-Map	Button 7		Delay On		
-Map	Button 8		Delay Sync		
-Map	Button 9		Chorus On		
-Map	Button 10		Shaper On		
-Map	Macro X		Filter 1 Freq		
-Map	Macro Y		Filter 1 Res
+Map	Button 4		Delay On		
+Map	Button 5		Delay Sync		
+Map	Button 6		Chorus On		
+Map	Button 7		Step Sequencer Run Mode		
+Map	Button 8		Step Sequencer Direction		
+Map	Button 9		Step Sequencer Synced		
+Map	Button 10		Step Sequencer Edit Mode		
+Map	Button 11		Filter 1 Self Osc		
+Map	Button 12		Filter 1 Param X		
+Map	Button 13		LFO 1 Tempo Sync		
+Map	Button 14		Mod Env Tempo Sync		
+Map	Button 15		Filter 3 Global Env Invert		
+Map	Button 16		Osc 1 Param B		
+Map	Macro X		Filter 3 Freq		
+Map	Macro Y		Filter 3 Res		
+Map	Thor Step 1		Pattern Step LED 1		
+Map	Thor Step 2		Pattern Step LED 2		
+Map	Thor Step 3		Pattern Step LED 3		
+Map	Thor Step 4		Pattern Step LED 4		
+Map	Thor Step 5		Pattern Step LED 5		
+Map	Thor Step 6		Pattern Step LED 6		
+Map	Thor Step 7		Pattern Step LED 7		
+Map	Thor Step 8		Pattern Step LED 8		
+Map	Thor Step 9		Pattern Step LED 9		
+Map	Thor Step 10		Pattern Step LED 10		
+Map	Thor Step 11		Pattern Step LED 11		
+Map	Thor Step 12		Pattern Step LED 12		
+Map	Thor Step 13		Pattern Step LED 13		
+Map	Thor Step 14		Pattern Step LED 14		
+Map	Thor Step 15		Pattern Step LED 15		
+Map	Thor Step 16		Pattern Step LED 16		
 					
 					
-Scope	Propellerheads	SubTractor Analog Synthesizer
+Scope	Propellerheads	SubTractor Analog Synthesizer			
 //	Control Surface Item	Key	Remotable Item	Scale	Mode
 Map	Pitch Bend		Pitch Bend		
 Map	Modulation		Mod Wheel		
-Map	Button 4		Select Previous Patch		
-Map	Button 5		Select Next Patch		
-Map	Fader 1		Master Level		
-Map	Fader 2		Mod Env Attack		
-Map	Fader 3		Mod Env Decay		
-Map	Fader 4		Mod Env Sustain		
-Map	Fader 5		Mod Env Release		
-Map	Fader 7		Amp Env Attack		
-Map	Fader 8		Amp Env Decay		
-Map	Fader 9		Amp Env Sustain		
-Map	Fader 10		Amp Env Release		
-Map	Fader 12		Osc1 Wave		
-Map	Fader 13		Osc1 Octave		
-Map	Fader 14		Osc1 Semitone		
-Map	Fader 15		Osc1 Fine Tune		
-Map	Fader 17		Osc2 Wave		
-Map	Fader 18		Osc2 Octave		
-Map	Fader 19		Osc2 Semitone		
-Map	Fader 20		Osc2 Fine Tune		
-Map	Knob 1		Filter2 Freq		
-Map	Knob 2		Filter2 Res		
-Map	Knob 3		Filter Env Attack		
-Map	Knob 4		Filter Env Decay		
-Map	Knob 5		Filter Env Sustain		
-Map	Knob 6		Filter Env Release		
-Map	Knob 7		Filter Env Amount		
-Map	Knob 8		Filter Env Vel Amount		
-Map	Knob 9		Osc1 Phase Diff		
-Map	Knob 10		Osc2 Phase Diff		
-Map	Knob 11		FM Amount		
-Map	Knob 12		Noise Decay		
-Map	Knob 13		Noise Color		
-Map	Knob 14		Noise Level		
-Map	Knob 15		Portamento		
-Map	Knob 16		Polyphony		
-Map	Button 1		Osc2 On/Off		
-Map	Button 2		Noise On/Off		
-Map	Button 3		Filter2 On/Off		
-Map	Button 6		Ring Mod		
-Map	Button 7		Mod Env Invert		
-Map	Button 8		Filter Env Invert		
-Map	Macro X		Filter Freq		
-Map	Macro Y		Filter Res		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Master Level
+Map	Fader 2		Amp Env Attack
+Map	Fader 3		Amp Env Decay
+Map	Fader 4		Amp Env Sustain
+Map	Fader 5		Amp Env Release
+Map	Fader 6		Filter Env Attack
+Map	Fader 7		Filter Env Decay
+Map	Fader 8		Filter Env Sustain
+Map	Fader 9		Filter Env Release
+Map	Fader 10		Filter Env Amount
+Map	Fader 11		Mod Env Attack
+Map	Fader 12		Mod Env Decay
+Map	Fader 13		Mod Env Sustain
+Map	Fader 14		Mod Env Release
+Map	Fader 15		Mod Env Gain
+Map	Knob 1		Filter2 Freq
+Map	Knob 2		Filter2 Res
+Map	Knob 3		Osc1 Phase Diff
+Map	Knob 4		Osc2 Phase Diff
+Map	Knob 5		LFO2 Rate
+Map	Knob 6		LFO2 Amount
+Map	Knob 7		LFO2 Kbd Track
+Map	Knob 8		LFO2 Delay
+Map	Knob 9		Portamento
+Map	Knob 10		Noise Decay
+Map	Knob 11		Noise Color
+Map	Knob 12		Noise Level
+Map	Knob 13		FM Amount
+Map	Knob 14		Osc Mix
+Map	Knob 15		LFO1 Rate
+Map	Knob 16		LFO1 Amount
+Map	Button 1		Key Mode
+Map	Button 2		Osc1 Phase Mode
+Map	Button 3		Osc2 Phase Mode
+Map	Button 4		LFO1 Wave
+Map	Button 5		LFO1 Dest
+Map	Button 6		LFO2 Dest
+Map	Button 7		Mod Env Invert
+Map	Button 8		Mod Env Dest
+Map	Button 9		Filter Env Invert
+Map	Button 10		Filter Type
+Map	Macro X		Filter Freq
+Map	Macro Y		Filter Res
 					
 					
 Scope	Propellerheads	Malstrom Graintable Synthesizer
