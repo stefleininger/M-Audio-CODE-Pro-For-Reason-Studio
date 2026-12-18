@@ -2,7 +2,7 @@ Propellerhead Remote Mapping File
 File Format Version	1.0.0				
 Control Surface Manufacturer	M-Audio				
 Control Surface Model	Code 25				
-Map Version	2.1.0				
+Map Version	2.1.1				
 					
 //This is a remote map for the M-Audio Code 25 and Reason 14				
 					
@@ -341,54 +341,65 @@ Map	Macro X		Filter Freq
 Map	Macro Y		Filter Res
 					
 					
-Scope	Propellerheads	Malstrom Graintable Synthesizer
+Scope	Propellerheads	Malstrom Graintable Synthesizer			
 //	Control Surface Item	Key	Remotable Item	Scale	Mode
 Map	Pitch Bend		Pitch Bend		
 Map	Modulation		Mod Wheel		
-Map	Button 4		Select Previous Patch		
-Map	Button 5		Select Next Patch		
-Map	Fader 1		Master Level		
-Map	Fader 2		Oscillator A Gain		
-Map	Fader 3		Oscillator A Motion		
-Map	Fader 4		Oscillator A Index		
-Map	Fader 5		Oscillator A Shift		
-Map	Fader 7		Oscillator B Gain		
-Map	Fader 8		Oscillator B Motion		
-Map	Fader 9		Oscillator B Index		
-Map	Fader 10		Oscillator B Shift		
-Map	Fader 12		Oscillator A Attack		
-Map	Fader 13		Oscillator A Decay		
-Map	Fader 14		Oscillator A Sustain		
-Map	Fader 15		Oscillator A Release		
-Map	Fader 17		Oscillator B Attack		
-Map	Fader 18		Oscillator B Decay		
-Map	Fader 19		Oscillator B Sustain		
-Map	Fader 20		Oscillator B Release		
-Map	Knob 1		Modulator A Rate		
-Map	Knob 2		Modulator B Rate		
-Map	Knob 3		Filter A Mode		
-Map	Knob 4		Filter A Env		
-Map	Knob 5		Filter Env Attack		
-Map	Knob 6		Filter Env Decay		
-Map	Knob 7		Filter Env Sustain		
-Map	Knob 8		Filter Env Release		
-Map	Knob 9		Filter B Freq		
-Map	Knob 10		Filter B Resonance		
-Map	Knob 11		Filter B Mode		
-Map	Knob 12		Filter B Env		
-Map	Knob 13		Filter Env Amount		
-Map	Knob 14		Shaper Amount		
-Map	Knob 15		Shaper Mode		
-Map	Knob 16		Spread Amount		
-Map	Button 1		Modulator A On/Off		
-Map	Button 2		Modulator B On/Off		
-Map	Button 6		Oscillator A On/Off		
-Map	Button 7		Oscillator B On/Off		
-Map	Button 8		Shaper On/Off		
-Map	Button 9		Filter A On/Off		
-Map	Button 10		Filter B On/Off		
-Map	Macro X		Filter A Freq		
-Map	Macro Y		Filter A Resonance		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Master Level
+Map	Fader 2		Oscillator A Gain
+Map	Fader 3		Oscillator B Gain
+Map	Fader 4		Oscillator A Index
+Map	Fader 5		Oscillator B Index
+Map	Fader 6		Oscillator A Attack
+Map	Fader 7		Oscillator A Decay
+Map	Fader 8		Oscillator A Sustain
+Map	Fader 9		Oscillator A Release
+Map	Fader 10		Oscillator A Motion
+Map	Fader 11		Oscillator B Attack
+Map	Fader 12		Oscillator B Decay
+Map	Fader 13		Oscillator B Sustain
+Map	Fader 14		Oscillator B Release
+Map	Fader 15		Oscillator B Motion
+Map	Fader 16		Filter Env Attack
+Map	Fader 17		Filter Env Decay
+Map	Fader 18		Filter Env Sustain
+Map	Fader 19		Filter Env Release
+Map	Fader 20		Filter Env Amount
+Map	Knob 1		Filter B Freq
+Map	Knob 2		Filter B Resonance
+Map	Knob 3		Oscillator A Octave
+Map	Knob 4		Oscillator B Octave
+Map	Knob 5		Modulator A Rate
+Map	Knob 6		Modulator A To Pitch
+Map	Knob 7		Modulator A To Index
+Map	Knob 8		Modulator A To Shift
+Map	Knob 9		Modulator B Rate
+Map	Knob 10		Modulator B To Motion
+Map	Knob 11		Modulator B To Level
+Map	Knob 12		Modulator B To Filter
+Map	Knob 13		Oscillator A Semi
+Map	Knob 14		Oscillator A Cent
+Map	Knob 15		Oscillator B Semi
+Map	Knob 16		Oscillator B Cent
+Map	Button 1		Filter A On/Off
+Map	Button 2		Filter B On/Off
+Map	Button 3		Shaper On/Off
+Map	Button 4		Filter A Env
+Map	Button 5		Filter A KBD Track
+Map	Button 6		Modulator A On/Off
+Map	Button 7		Modulator B On/Off
+Map	Button 8		Oscillator A On/Off
+Map	Button 9		Oscillator B On/Off
+Map	Button 10		Filter Env Invert
+Map	Button 11		Filter A Mode
+Map	Button 12		Shaper Mode
+Map	Button 13		Filter B Mode
+Map	Button 14		Filter B Env
+Map	Button 15		Filter B KBD Track
+Map	Macro X		Filter A Freq
+Map	Macro Y		Filter A Resonance
 					
 					
 Scope	Propellerheads	ID8 Instrument Device
