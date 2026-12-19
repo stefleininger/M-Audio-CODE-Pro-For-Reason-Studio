@@ -1,4 +1,4 @@
-# M-Audio Code 25 — Codec Remote & Mapping pour Reason Studio
+# M-Audio Code 25 Pro — Codec Remote & Mapping pour Reason Studio
 
 Codec de surface de contrôle personnalisé (**Lua Remote**) et fichier de mappage (`.remotemap`) conçus pour exploiter le **M-Audio Code 25** dans **Reason** avec un retour visuel par LED via **SysEx**, un moteur de **modes XY** et une structure modulaire facile à maintenir.
 
