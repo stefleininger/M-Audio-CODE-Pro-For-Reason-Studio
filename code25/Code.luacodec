@@ -1,0 +1,60 @@
+version={0,0,1}
+
+function remote_supported_control_surfaces()
+	local surfaces =
+		{
+			{ manufacturer="M-Audio", model="Code 25 Pro",
+				source="Code25.lua", picture="Code25_96x96.png",
+				in_ports={ 
+                    {description="USB MIDI In"},
+                    {description="Editor"},
+					{description="HUI (transport)"}
+                },
+				out_ports={
+					{description="USB MIDI Out"},
+                    {description="Editor"},
+					{description="HUI (transport)"}
+				},
+				has_keyboard=true,
+				
+				setup_info_text="The Code 25 needs to be in its default state, with all buttons, encoders and faders should be set to MIDI mode (red Mode buttons).",
+				setup_user_action_text="Make sure the Code 25 is in its default state, with all buttons, encoders and faders set to MIDI mode (red Mode buttons)."
+
+			},
+			{ manufacturer="M-Audio", model="Code 49",
+				source="Code49.lua", picture="Code49_96x96.png",
+				in_ports={ 
+                    {description="USB MIDI In"},
+                    {description="Editor"},
+					{description="HUI (transport)"}
+                },
+				out_ports={
+					{description="USB MIDI Out"},
+                    {description="Editor"},
+					{description="HUI (transport)"}
+				},
+				has_keyboard=true,
+				
+				setup_info_text="The Code 49 needs to be in its default state, with all buttons, encoders and faders should be set to MIDI mode (red Mode buttons).",
+				setup_user_action_text="Please make sure the Code 49 is in its default state, with all buttons, encoders and faders set to MIDI mode (red Mode buttons)"
+			},
+			{ manufacturer="M-Audio", model="Code 61",
+				source="Code61.lua", picture="Code61_96x96.png",
+				in_ports={ 
+                    {description="USB MIDI In"},
+                    {description="Editor"},
+					{description="HUI (transport)"}
+                },
+				out_ports={
+					{description="USB MIDI Out"},
+                    {description="Editor"},
+					{description="HUI (transport)"}
+				},
+				has_keyboard=true,
+				
+				setup_info_text="The Code 61 needs to be in its default state, with all buttons, encoders and faders should be set to MIDI mode (red Mode buttons).",
+				setup_user_action_text="Please make sure the Code 61 is in its default state, with all buttons, encoders and faders set to MIDI mode (red Mode buttons)"
+			},
+		}
+	return surfaces
+end 
